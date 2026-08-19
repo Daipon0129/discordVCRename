@@ -1,12 +1,13 @@
 import os
+import discord
+from discord.ext import commands
+
+# ====== トークンは環境変数から読む ======
 TOKEN = os.getenv("TOKEN")
 
 # ====== だいぽんのチャンネルID ======
 GAME_LIST_CHANNEL_ID = 1539424343090536509   # #ゲームリスト
 NOTICE_CHANNEL_ID = 1058150283466776667      # #開始通知
-
-# ====== Botトークン ======
-TOKEN ="MTUzOTQ0ODAzNDc4MDUxNjQ4Mg.GiD0bu.0QnrmgCUqYE4wC9HiAP_Y_Lc_NaxFlLmWmp83o"
 
 # ====== VC対象（VC1 / VC2） ======
 VC1_ID = 1080123317517820004
